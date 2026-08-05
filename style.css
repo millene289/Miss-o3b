@@ -2,4 +2,28 @@
     --cor-fundo: rgba(160, 11, 11, 0.556);
     --cor-principal:rgba(153, 48, 0, 0.677);
     --cor-secundaria:rgba(179, 139, 31, 0.784);
+    --cor-destaque:rgb(219, 213, 213);
+    --cor-texto:black;
+}
+
+
+body {
+     background-color: var(--cor-fundo);
+     color: var (--cor-destaque);
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height: 100vh;
+}
+
+.caixa-principal {
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    background-color: var(--cor-destaque);
 }
