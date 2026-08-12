@@ -39,5 +39,5 @@ button {
 
 button:hover{
     background-color: (--color-destaque);
-    color:var(--cor-principal)
+    color:var(--cor-principal);
 }
